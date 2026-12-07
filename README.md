@@ -23,3 +23,7 @@
 - patch.json 存放可读的界面补丁。安装时以本机原版为基础，仅替换客户端 ASAR；ZIP 无需打包客户端、登录信息或聊天记录。
 
 这是独立的社区定制。上游 OpenCode 的许可见 [LICENSE-OpenCode](LICENSE-OpenCode)，源自 Obsidian Prism 的部分及其改作按 [GPL v3](LICENSE-Obsidian-Prism) 分发。相关源码见 patch.json 及 [Obsidian Prism v1.0.8](https://github.com/RMvdesi/obsidian-prism/tree/v1.0.8)。
+
+## 可选的主管提示词
+
+[查看主管调度与验收提示词](docs/manager-prompt.md)。适用于已配置 `manager` 和 `writer`、`analyst`、`coder`、`media`、`muse` 子代理的 OpenCode。可将内容合并到 `~/.config/opencode/AGENTS.md`。皮肤安装器不写入代理规则。
